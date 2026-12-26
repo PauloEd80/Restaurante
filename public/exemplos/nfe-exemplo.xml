@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc><NFe><infNFe Id="NFe43261075315333000109550010000123451000123456" versao="4.00">
+<ide><nNF>12345</nNF><dhEmi>2026-10-14T09:30:00-03:00</dhEmi></ide>
+<emit><CNPJ>75315333000109</CNPJ><xNome>Atacadão Distribuidora S.A.</xNome></emit>
+<det nItem="1"><prod><xProd>FILE DE FRANGO CONGELADO</xProd><NCM>02071400</NCM><uCom>KG</uCom><qCom>120</qCom><vUnCom>18.90</vUnCom><vProd>2268.00</vProd></prod></det>
+<det nItem="2"><prod><xProd>ARROZ TIPO 1 5KG</xProd><NCM>10063021</NCM><uCom>UN</uCom><qCom>40</qCom><vUnCom>27.50</vUnCom><vProd>1100.00</vProd></prod></det>
+<det nItem="3"><prod><xProd>TOMATE ITALIANO</xProd><NCM>07020000</NCM><uCom>KG</uCom><qCom>60</qCom><vUnCom>6.80</vUnCom><vProd>408.00</vProd></prod></det>
+<det nItem="4"><prod><xProd>QUEIJO MUSSARELA FATIADO</xProd><NCM>04069000</NCM><uCom>KG</uCom><qCom>15</qCom><vUnCom>39.90</vUnCom><vProd>598.50</vProd></prod></det>
+<det nItem="5"><prod><xProd>MARMITEX DESCARTAVEL N8</xProd><NCM>76151000</NCM><uCom>CX</uCom><qCom>10</qCom><vUnCom>45.00</vUnCom><vProd>450.00</vProd></prod></det>
+<total><ICMSTot><vNF>4824.50</vNF></ICMSTot></total>
+</infNFe></NFe></nfeProc>
